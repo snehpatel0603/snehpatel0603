@@ -4,37 +4,45 @@
   <img alt="Sneh Patel — Development, data, and automation" src="assets/profile-banner.png">
 </picture>
 
-**I build full-stack applications, data tools, and workflow automations.**
+**I build full-stack apps, make data useful, and automate the work in between.**
 
-I study computer science at Ontario Tech University. At the Government of Ontario, I work on business intelligence, enterprise reporting, and internal tools.
+I study computer science at Ontario Tech University and work on business intelligence, enterprise reporting, and internal tools at the Government of Ontario.
 
 **[Portfolio](https://sneh-patel.com/) · [LinkedIn](https://www.linkedin.com/in/snehpatel6300/)**
 
-## Selected work
+## Featured projects
 
-### [OPS Relay](https://github.com/snehpatel0603/ops-relay-portfolio)
+### SkyTracker
+
+A full-stack airline application that spans flight search, booking, and reporting. I worked across the Vue interface, Express REST APIs, and MongoDB, including authentication and real-time updates.
+
+**[Try the flight search demo ↗](https://sneh-patel.com/SkyTracker/) · [Explore the source](https://github.com/snehpatel0603/SkyTracker)**
+
+[![SkyTracker comparing sample flights from Toronto to Vancouver](assets/skytracker-preview.png)](https://sneh-patel.com/SkyTracker/)
+
+*Search, sort, and compare fictional flights in the browser.*
+
+**Vue 3 · Express · MongoDB · Socket.IO**
+
+### OPS Relay
 
 **🏆 OPS Got Talent Winner · Ontario Public Service**
 
-An accessible, bilingual knowledge portal prototype with team document search, onboarding checklists, and a manager view for tracking progress.
+A bilingual knowledge portal prototype that helps teams find resources, track onboarding, and see progress at a glance.
 
-[![OPS Relay demo showing onboarding progress and document access by team with sample data](assets/ops-relay-preview.png)](https://github.com/snehpatel0603/ops-relay-portfolio)
+**[Explore the source and setup](https://github.com/snehpatel0603/ops-relay-portfolio#readme)**
 
-**React · Vite · Tailwind CSS** · [Explore the source and setup](https://github.com/snehpatel0603/ops-relay-portfolio#readme)
+[![OPS Relay team analytics showing onboarding progress and document access](assets/ops-relay-preview.png)](https://github.com/snehpatel0603/ops-relay-portfolio)
 
-### [SkyTracker](https://github.com/snehpatel0603/SkyTracker)
+**React · Vite · Tailwind CSS · Accessibility**
 
-A full-stack airline application with flight search, booking, and reporting. I worked across the Vue interface, Express REST APIs, and MongoDB, including authentication and real-time updates.
-
-**Vue 3 · Node.js · Express · MongoDB · Socket.IO**
-
-### Enterprise reporting and automation
+## Data and automation
 
 My [portfolio case studies](https://sneh-patel.com/) cover project health, contract and supplier reporting, and vulnerability remediation. I’ve contributed data validation, dashboard improvements, and acceptance testing, and built automated approval and reporting workflows.
 
 **Power BI · SQL · DAX · Power Query · Power Automate**
 
-## Skills
+## Toolbox
 
 | Area | Tools and practices |
 | --- | --- |
