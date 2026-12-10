@@ -1,21 +1,26 @@
-![Sneh Patel](assets/profile-banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.png">
+  <img alt="Sneh Patel — Development, data, and automation" src="assets/profile-banner.png">
+</picture>
 
-**Full-stack development · Data & business intelligence · Automation**
+**I build full-stack applications, data tools, and workflow automations.**
 
-I build web applications, work with databases and data models, and automate reporting and operational workflows. I’m studying computer science at Ontario Tech University, and my work with the Government of Ontario includes enterprise reporting, business intelligence, and improving internal tools.
+I study computer science at Ontario Tech University. At the Government of Ontario, I work on business intelligence, enterprise reporting, and internal tools.
 
-[Portfolio](https://sneh-patel.com/) · [LinkedIn](https://www.linkedin.com/in/snehpatel6300/)
+**[Portfolio](https://sneh-patel.com/) · [LinkedIn](https://www.linkedin.com/in/snehpatel6300/)**
 
 ## Selected work
 
 ### [OPS Relay](https://github.com/snehpatel0603/ops-relay-portfolio)
 
-An Ontario Public Service knowledge portal prototype with team document search, onboarding checklists, and a manager view for tracking progress. It includes English and French interfaces and a high-contrast mode.
+**🏆 OPS Got Talent Winner · Ontario Public Service**
 
-> [!NOTE]
-> **OPS Got Talent Winner** · Ontario Public Service
+An accessible, bilingual knowledge portal prototype with team document search, onboarding checklists, and a manager view for tracking progress.
 
-**React · Vite · Tailwind CSS · Accessibility**
+[![OPS Relay demo showing onboarding progress and document access by team with sample data](assets/ops-relay-preview.png)](https://github.com/snehpatel0603/ops-relay-portfolio)
+
+**React · Vite · Tailwind CSS** · [Explore the source and setup](https://github.com/snehpatel0603/ops-relay-portfolio#readme)
 
 ### [SkyTracker](https://github.com/snehpatel0603/SkyTracker)
 
@@ -25,7 +30,7 @@ A full-stack airline application with flight search, booking, and reporting. I w
 
 ### Enterprise reporting and automation
 
-My [portfolio case studies](https://sneh-patel.com/) cover project portfolio health, contract and supplier reporting, and vulnerability remediation. My contributions include data validation, dashboard and filter improvements, and acceptance testing. I also build workflow automations for approvals and reporting.
+My [portfolio case studies](https://sneh-patel.com/) cover project health, contract and supplier reporting, and vulnerability remediation. I’ve contributed data validation, dashboard improvements, and acceptance testing, and built automated approval and reporting workflows.
 
 **Power BI · SQL · DAX · Power Query · Power Automate**
 
