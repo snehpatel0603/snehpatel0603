@@ -24,6 +24,18 @@ A full-stack airline application that spans flight search, booking, and reportin
 
 **Vue 3 · Express · MongoDB · Socket.IO**
 
+### ApexFlow
+
+How did Max Verstappen finish 50.324 seconds ahead of Lewis Hamilton in Bahrain? Replay all 57 laps of the 2024 Grand Prix, compare any two starters, and see where pit stops changed the gap.
+
+**[Replay the race](https://sneh-patel.com/apexflow/) · [GitHub repository](https://github.com/snehpatel0603/ApexFlow)**
+
+[![ApexFlow lap times, pit entries and running order for the 2024 Bahrain Grand Prix](assets/apexflow-preview.png)](https://sneh-patel.com/apexflow/)
+
+I extended [LucDictus’s F1 data platform](https://github.com/LucDictus/f1-data-platform) with a lap-by-lap comparison and a browser dashboard that reads exported race data.
+
+**Python · DuckDB · dbt · JavaScript**
+
 ### OPS Relay
 
 **🏆 OPS Got Talent Winner · Ontario Public Service**
