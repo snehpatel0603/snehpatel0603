@@ -12,6 +12,18 @@ I study computer science at Ontario Tech University and work on business intelli
 
 ## Featured projects
 
+### StockLens
+
+Can a model predict a stock’s next 21 trading sessions better than simply forecasting no change? StockLens compares ridge regression, Extra Trees, and gradient boosting against that baseline, then shows how the chosen model performed on unseen dates.
+
+**[Launch StockLens](https://stocklens-5a2e.onrender.com/) · [Explore the source](https://github.com/snehpatel0603/StockLens) · [Read the evaluation method](https://github.com/snehpatel0603/StockLens/blob/main/MODEL.md)**
+
+[![StockLens research dashboard showing an illustrative return chart and annualized returns using synthetic prices](assets/stocklens-preview.png)](https://stocklens-5a2e.onrender.com/)
+
+*Local preview with synthetic prices. The app also lets you adjust discounted cash flow assumptions and explore 10,000 simulated investment paths.*
+
+**Python · FastAPI · scikit-learn · NumPy · HTTPX · exchange_calendars**
+
 ### SkyTracker
 
 A full-stack airline application that spans flight search, booking, and reporting. I worked across the Vue interface, Express REST APIs, and MongoDB, including authentication and real-time updates.
