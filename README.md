@@ -14,15 +14,17 @@ I study computer science at Ontario Tech University and work on business intelli
 
 ### StockLens
 
-Can a model predict a stock’s next 21 trading sessions better than simply forecasting no change? StockLens compares ridge regression, Extra Trees, and gradient boosting against that baseline, then shows how the chosen model performed on unseen dates.
+StockLens explains why a US stock earns a **Buy, Wait or No Buy** rating. Compare its price with its 52-week range, check earnings surprises and valuation, and save tickers to a watchlist that syncs across devices.
 
-**[Launch StockLens](https://stocklens-5a2e.onrender.com/) · [Explore the source](https://github.com/snehpatel0603/StockLens) · [Read the evaluation method](https://github.com/snehpatel0603/StockLens/blob/main/MODEL.md)**
+**[Launch StockLens](https://stocklens-5a2e.onrender.com/) · [Explore the source](https://github.com/snehpatel0603/StockLens) · [Model evaluation](https://github.com/snehpatel0603/StockLens/blob/main/MODEL.md)**
 
-[![StockLens research dashboard showing an illustrative return chart and annualized returns using synthetic prices](assets/stocklens-preview.png)](https://stocklens-5a2e.onrender.com/)
+[![StockLens showing market indices, a saved watchlist and the reasons behind a GOOGL assessment](assets/stocklens-preview.png)](https://stocklens-5a2e.onrender.com/)
 
-*Local preview with synthetic prices. The app also lets you adjust discounted cash flow assumptions and explore 10,000 simulated investment paths.*
+*Illustrative owner view with a saved watchlist and Alpaca market data. Public sessions use separate price feeds.*
 
-**Python · FastAPI · scikit-learn · NumPy · HTTPX · exchange_calendars**
+The dashboard uses explicit screening rules. A separate research API tests forecasts on unseen dates and simulates 10,000 investment paths. The owner-only view also analyzes sentiment in Alpaca news headlines.
+
+**Python · FastAPI · Supabase Auth · PostgreSQL · scikit-learn · NumPy · JavaScript · Docker**
 
 ### SkyTracker
 
