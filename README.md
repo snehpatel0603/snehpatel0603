@@ -18,7 +18,7 @@ StockLens explains why a US stock earns a **Buy, Wait or No Buy** rating. Compar
 
 **[Launch StockLens](https://stocklens-5a2e.onrender.com/) · [Explore the source](https://github.com/snehpatel0603/StockLens) · [Model evaluation](https://github.com/snehpatel0603/StockLens/blob/main/MODEL.md)**
 
-[![StockLens showing market indices, a saved watchlist and the reasons behind a GOOGL assessment](assets/stocklens-preview.png)](https://stocklens-5a2e.onrender.com/)
+[![StockLens showing market indices, a saved watchlist and the reasons behind a GOOGL assessment](assets/stocklens-dashboard-49c2f104.png)](https://stocklens-5a2e.onrender.com/)
 
 *Illustrative owner view with a saved watchlist and Alpaca market data. Public sessions use separate price feeds.*
 
